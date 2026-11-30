@@ -55,7 +55,7 @@ The full list is in [SAP requirements](docs/en/01-overview/README.md#sap-require
 1. Get the repository: `git clone https://github.com/Onibex/oneconnect-data-modeler-s4hana.git`, or **Code → Download ZIP** on GitHub.
 2. Import the packages with abapGit, one **offline** repository per package folder, in this order: `ZONIBEX_ONECONNECT`, `ZONIBEX_BW`, `ZONIBEX_ONECONNECT_BOR_EVENT`, `ZONIBEX_BTE`, `ZONIBEX_ONECONNECT_RAP_EVENT`. For each one, zip the folder with `.abapgit.xml` and `src/` at the root of the zip, use **Import zip**, run **Pull** and activate. See [Importing the packages with abapGit](docs/en/02-installation/01-import-with-abapgit.md).
 3. Complete the [steps after the import](docs/en/02-installation/02-post-installation.md): RFC destination to the Smart Gateway, parameters, number ranges, application log, Business Transaction Events, event linkages, transactions and roles.
-4. Create your first entity in transaction `ZONT_ONECM`, following the [user manuals](docs/en/03-user-manuals/README.md).
+4. Work with your entities in transaction `ZONT_ONECM`, following the [user manuals](docs/en/03-user-manuals/README.md). In this edition, entities are cloned or transported from existing ones, and the `ANY` entity sends individual tables; building the joins of a new entity with the graphical editor or loading it from Excel is reserved for the full product (see [Public edition](docs/en/04-reference/README.md)).
 
 ### Documentation
 
@@ -194,7 +194,7 @@ La lista completa está en [Requisitos de SAP](docs/es/01-overview/README.md#req
 1. Obtenga el repositorio: `git clone https://github.com/Onibex/oneconnect-data-modeler-s4hana.git`, o **Code → Download ZIP** en GitHub.
 2. Importe los paquetes con abapGit, un repositorio **offline** por carpeta de paquete, en este orden: `ZONIBEX_ONECONNECT`, `ZONIBEX_BW`, `ZONIBEX_ONECONNECT_BOR_EVENT`, `ZONIBEX_BTE`, `ZONIBEX_ONECONNECT_RAP_EVENT`. Para cada uno, comprima la carpeta con `.abapgit.xml` y `src/` en la raíz del zip, use **Import zip**, ejecute **Pull** y active. Vea [Importación de los paquetes con abapGit](docs/es/02-installation/01-import-with-abapgit.md).
 3. Complete los [pasos posteriores a la importación](docs/es/02-installation/02-post-installation.md): destino RFC hacia el Smart Gateway, parámetros, rangos de números, log de aplicación, Business Transaction Events, enlaces de eventos, transacciones y roles.
-4. Cree su primera entidad en la transacción `ZONT_ONECM`, siguiendo los [manuales de uso](docs/es/03-user-manuals/README.md).
+4. Trabaje con sus entidades en la transacción `ZONT_ONECM`, siguiendo los [manuales de uso](docs/es/03-user-manuals/README.md). En esta edición, las entidades se clonan o se transportan desde otras existentes y la entidad `ANY` envía tablas individuales; armar las uniones de una entidad nueva con el editor gráfico o cargarla desde Excel se reserva para el producto completo (vea [Edición pública](docs/es/04-reference/README.md)).
 
 ### Documentación
 
