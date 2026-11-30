@@ -1,0 +1,78 @@
+# SPDX-License-Identifier: LicenseRef-PolyForm-Strict-1.0.0 OR LicenseRef-PolyForm-Free-Trial-1.0.0
+# Copyright (c) 2026 Onibex, LLC. All rights reserved.
+#
+# Part of Onibex OneConnect Data Modeler for SAP S/4HANA.
+# Source-available under PolyForm Strict 1.0.0 / PolyForm Free Trial 1.0.0.
+# Commercial licenses: contact@onibex.com — see LICENSE.
+
+name: Bug
+description: Something in the OneConnect Data Modeler does not behave as documented.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Remove customer names, system names, users, hosts and business data before you
+        paste anything. If this is a security vulnerability, close this and follow
+        [SECURITY.md](../blob/main/SECURITY.md) instead.
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected, and what happened instead
+      description: The broken behavior, not the fix you had in mind. The cause is often somewhere else.
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: How to reproduce it
+      placeholder: |
+        1. Transaction or program …
+        2. Entity, and the event that triggers it …
+        3. …
+    validations:
+      required: true
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Where
+      options:
+        - Entity modeling (ZONT_ONECM)
+        - Batch sending
+        - Real-time sending (BOR or class events, BAdIs)
+        - RAP business events (ZONIBEX_ONECONNECT_RAP_EVENT)
+        - Business Transaction Events (ZONIBEX_BTE)
+        - BW extractor and Data Lake customizing (ZONIBEX_BW)
+        - Parameters, logs or reprocessing
+        - Installation with abapGit
+        - Not sure
+    validations:
+      required: true
+
+  - type: input
+    id: release
+    attributes:
+      label: SAP release
+      placeholder: e.g. SAP_BASIS 758, S4CORE 108
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Application log (SLG1, object ZONI_OC) or short dump (ST22)
+      description: The messages, or the error analysis and the source position of the dump.
+      render: text
+    validations:
+      required: false
+
+  - type: input
+    id: version
+    attributes:
+      label: Version of this repository
+      placeholder: e.g. a release tag, or a commit sha
+    validations:
+      required: false

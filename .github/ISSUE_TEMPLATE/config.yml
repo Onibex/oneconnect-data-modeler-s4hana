@@ -1,0 +1,18 @@
+# SPDX-License-Identifier: LicenseRef-PolyForm-Strict-1.0.0 OR LicenseRef-PolyForm-Free-Trial-1.0.0
+# Copyright (c) 2026 Onibex, LLC. All rights reserved.
+#
+# Part of Onibex OneConnect Data Modeler for SAP S/4HANA.
+# Source-available under PolyForm Strict 1.0.0 / PolyForm Free Trial 1.0.0.
+# Commercial licenses: contact@onibex.com — see LICENSE.
+
+blank_issues_enabled: false
+contact_links:
+  - name: Production use, licensing, or commercial support
+    url: mailto:contact@onibex.com
+    about: Questions about using the OneConnect Data Modeler in production or about its license go to Onibex directly, not to this tracker.
+  - name: Security vulnerability
+    url: https://github.com/Onibex/oneconnect-data-modeler-s4hana/blob/main/SECURITY.md
+    about: Do not open a public issue. Follow the disclosure process instead.
+  - name: How do I…?
+    url: https://github.com/Onibex/oneconnect-data-modeler-s4hana/blob/main/docs/en/03-user-manuals/README.md
+    about: The user manuals of the Data Modeler answer most questions about its daily use.

@@ -1,0 +1,78 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_CLAS" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <VSEOCLASS>
+    <CLSNAME>ZONCL_CENTRAL_BOR_EVENT</CLSNAME>
+    <LANGU>E</LANGU>
+    <DESCRIPT>Central Point for BOR Event</DESCRIPT>
+    <STATE>1</STATE>
+    <CLSCCINCL>X</CLSCCINCL>
+    <FIXPT>X</FIXPT>
+    <UNICODE>X</UNICODE>
+   </VSEOCLASS>
+   <DESCRIPTIONS_SUB>
+    <SEOSUBCOTX>
+     <CMPNAME>SEND_EVENT</CMPNAME>
+     <SCONAME>IV_EVENT</SCONAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Event</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>SEND_EVENT</CMPNAME>
+     <SCONAME>IV_OBJ_KEY</SCONAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Object key</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>SEND_EVENT</CMPNAME>
+     <SCONAME>IV_OBJ_TYPE</SCONAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Object Type</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>SEND_EVENT</CMPNAME>
+     <SCONAME>IV_UPDATE_TASK</SCONAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Truth Value: True/False</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>SET_ASSET</CMPNAME>
+     <SCONAME>IS_ANLA</SCONAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Asset Master Record Segment</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>SET_ASSET</CMPNAME>
+     <SCONAME>IV_ACTION</SCONAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>General Field with Length 2, for Function Modules</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>SET_MEAS_DOC</CMPNAME>
+     <SCONAME>IS_IMRG</SCONAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Measurement Document</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>SET_MEAS_DOC</CMPNAME>
+     <SCONAME>IV_ACTION</SCONAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Character Field of Length 1</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>SET_PROJ</CMPNAME>
+     <SCONAME>IS_PROJ</SCONAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Project definition</DESCRIPT>
+    </SEOSUBCOTX>
+    <SEOSUBCOTX>
+     <CMPNAME>SET_PROJ</CMPNAME>
+     <SCONAME>IV_ACTION</SCONAME>
+     <LANGU>E</LANGU>
+     <DESCRIPT>Character Field of Length 1</DESCRIPT>
+    </SEOSUBCOTX>
+   </DESCRIPTIONS_SUB>
+  </asx:values>
+ </asx:abap>
+</abapGit>

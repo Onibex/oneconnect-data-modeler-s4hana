@@ -1,0 +1,53 @@
+# SPDX-License-Identifier: LicenseRef-PolyForm-Strict-1.0.0 OR LicenseRef-PolyForm-Free-Trial-1.0.0
+# Copyright (c) 2026 Onibex, LLC. All rights reserved.
+#
+# Part of Onibex OneConnect Data Modeler for SAP S/4HANA.
+# Source-available under PolyForm Strict 1.0.0 / PolyForm Free Trial 1.0.0.
+# Commercial licenses: contact@onibex.com — see LICENSE.
+
+name: ci
+
+# pull_request runs unfiltered on purpose: if these jobs become required status
+# checks on main, a path-filtered required check would never report on a pull
+# request that does not touch the filtered paths, and the pull request would wait
+# forever.
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  # ───────────────────────────────────────────────────────────────────────────
+  # ABAP syntax. abaplint parses every ABAP source under abap/ for the release
+  # this version was developed in (ABAP 7.58, SAP S/4HANA 2023). It checks the
+  # grammar, not types or activation: the final check is always the activation
+  # in an SAP system.
+  #
+  # The configuration is .github/abaplint.json:
+  #   - parser_error fails on any statement the parser does not understand.
+  #   - avoid_use, with only its break option on, fails on any BREAK or
+  #     BREAK-POINT statement, so a breakpoint left behind never reaches main.
+  #   - globalMacros declares macros that come from SAP standard includes the
+  #     parser cannot see: BEGIN_DATA, END_DATA, BEGIN_METHOD and END_METHOD of
+  #     the BOR implementation programs.
+  #
+  # The CLI version is pinned, so a new abaplint release cannot turn the job red
+  # for a reason unrelated to the commit under test.
+  # ───────────────────────────────────────────────────────────────────────────
+  abaplint:
+    name: ABAP syntax (abaplint, ABAP 7.58)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Parse the ABAP sources
+        run: npx --yes @abaplint/cli@2.120.70 .github/abaplint.json

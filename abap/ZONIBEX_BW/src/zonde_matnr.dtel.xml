@@ -1,0 +1,36 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_DTEL" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <DD04V>
+    <ROLLNAME>ZONDE_MATNR</ROLLNAME>
+    <DDLANGUAGE>E</DDLANGUAGE>
+    <DOMNAME>MATNR</DOMNAME>
+    <HEADLEN>40</HEADLEN>
+    <SCRLEN1>10</SCRLEN1>
+    <SCRLEN2>20</SCRLEN2>
+    <SCRLEN3>40</SCRLEN3>
+    <DDTEXT>Material_key</DDTEXT>
+    <REPTEXT>Material_key</REPTEXT>
+    <SCRTEXT_S>Matnr_key</SCRTEXT_S>
+    <SCRTEXT_M>Material_key</SCRTEXT_M>
+    <SCRTEXT_L>Material_key</SCRTEXT_L>
+    <DTELMASTER>E</DTELMASTER>
+    <REFKIND>D</REFKIND>
+   </DD04V>
+   <I18N_LANGS>
+    <LANGU>S</LANGU>
+   </I18N_LANGS>
+   <DD04_TEXTS>
+    <item>
+     <DDLANGUAGE>S</DDLANGUAGE>
+     <DDTEXT>Material_llave</DDTEXT>
+     <REPTEXT>Material_llave</REPTEXT>
+     <SCRTEXT_S>Mat_llave</SCRTEXT_S>
+     <SCRTEXT_M>Material_llave</SCRTEXT_M>
+     <SCRTEXT_L>Material_llave</SCRTEXT_L>
+    </item>
+   </DD04_TEXTS>
+  </asx:values>
+ </asx:abap>
+</abapGit>

@@ -1,0 +1,13 @@
+# Never commit raw abapGit zips - only the unzipped structure
+*.zip
+
+# OS / editor noise
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
+
+# Local environment and assistant notes, never versioned
+.env
+.claude/

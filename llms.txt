@@ -1,0 +1,71 @@
+# Onibex OneConnect Data Modeler for SAP S/4HANA — ABAP source code (abapGit)
+
+> ABAP source code of the OneConnect Data Modeler, Phase 1 ("Model") of Onibex OneConnect, the Real-Time Data Bridge for SAP S/4HANA. Inside an SAP S/4HANA system, the Data Modeler models SAP Data Products (entities built by joining SAP tables and CDS views) and sends their data and metadata as JSON, in batch or in real time (BOR and class workflow events, RAP business events, FI Business Transaction Events, BAdIs), through an SM59 HTTP destination to the OneConnect Smart Gateway. Five abapGit packages, 583 development objects and 34 function modules, developed in SAP S/4HANA 2023 (SAP_BASIS 758). Documentation in English and Spanish. This is the public edition: some features are not included and are reserved for customers who acquire the full OneConnect product (the graphical editor for the joins between the tables of an entity; the loading of the tables, columns and filters of the entities from Excel in the Data Modeler; the extraction and sending of BW extractors (DataSources), on screen, in the background and scheduled, with the extractor checker and the proposal of field aliases; and the processing programs for output messages (NACE)); contact contact@onibex.com.
+
+Published by Onibex, LLC (https://www.onibex.com). Each documentation page exists in English (`docs/en/`) and Spanish (`docs/es/`) with the same path. The user manuals of the Data Modeler are maintained in https://github.com/Onibex/oneconnect-docs and are only indexed here. SAP and other SAP products and services mentioned herein are trademarks or registered trademarks of SAP SE or an SAP affiliate company in Germany and other countries. Names are used for identification only. Onibex is an independent company and is not endorsed by, sponsored by, or affiliated with SAP SE.
+
+Source-available (PolyForm Strict 1.0.0 or PolyForm Free Trial 1.0.0), not open source. A commercial license is required for production or other commercial use. See [LICENSE](https://github.com/Onibex/oneconnect-data-modeler-s4hana/blob/main/LICENSE) and [COMMERCIAL-LICENSE.md](https://github.com/Onibex/oneconnect-data-modeler-s4hana/blob/main/COMMERCIAL-LICENSE.md) before integrating this project into a product or service.
+
+## Start here
+
+- [README](https://github.com/Onibex/oneconnect-data-modeler-s4hana/blob/main/README.md): what the repository contains, requirements, quick start and FAQ, in English and Spanish.
+- [Overview](https://github.com/Onibex/oneconnect-data-modeler-s4hana/blob/main/docs/en/01-overview/README.md): what the OneConnect Data Modeler is, how the five packages relate to each other, SAP requirements.
+
+## Documentation (English)
+
+- [Index](https://github.com/Onibex/oneconnect-data-modeler-s4hana/blob/main/docs/en/README.md)
+- [Installation](https://github.com/Onibex/oneconnect-data-modeler-s4hana/blob/main/docs/en/02-installation/README.md)
+- [Importing the packages with abapGit](https://github.com/Onibex/oneconnect-data-modeler-s4hana/blob/main/docs/en/02-installation/01-import-with-abapgit.md): prerequisites, packages, import order.
+- [Steps after the import](https://github.com/Onibex/oneconnect-data-modeler-s4hana/blob/main/docs/en/02-installation/02-post-installation.md): RFC destination, parameters, number ranges, application log, BTE, event linkages, roles.
+- [User manuals](https://github.com/Onibex/oneconnect-data-modeler-s4hana/blob/main/docs/en/03-user-manuals/README.md): index of the OneConnect user manuals and Help Center articles.
+- [Reference](https://github.com/Onibex/oneconnect-data-modeler-s4hana/blob/main/docs/en/04-reference/README.md)
+- [ZONIBEX_ONECONNECT](https://github.com/Onibex/oneconnect-data-modeler-s4hana/blob/main/docs/en/04-reference/01-zonibex-oneconnect.md): the core: entity modeling, sending engine, parameters, logs, reprocessing.
+- [ZONIBEX_ONECONNECT_RAP_EVENT](https://github.com/Onibex/oneconnect-data-modeler-s4hana/blob/main/docs/en/04-reference/02-zonibex-oneconnect-rap-event.md): RAP business events and the rules subpackage ZONIBEX_ONECONNECT_RAP_EO.
+- [ZONIBEX_ONECONNECT_BOR_EVENT](https://github.com/Onibex/oneconnect-data-modeler-s4hana/blob/main/docs/en/04-reference/03-zonibex-oneconnect-bor-event.md): custom BOR object types and events.
+- [ZONIBEX_BTE](https://github.com/Onibex/oneconnect-data-modeler-s4hana/blob/main/docs/en/04-reference/04-zonibex-bte.md): FI Business Transaction Events.
+- [ZONIBEX_BW](https://github.com/Onibex/oneconnect-data-modeler-s4hana/blob/main/docs/en/04-reference/05-zonibex-bw.md): customizing of the BW extractors and the Data Lake.
+- [Object list](https://github.com/Onibex/oneconnect-data-modeler-s4hana/blob/main/docs/en/04-reference/06-object-list/README.md): development objects, one page per package.
+
+## Documentación (español)
+
+- [Índice](https://github.com/Onibex/oneconnect-data-modeler-s4hana/blob/main/docs/es/README.md)
+- [Visión general](https://github.com/Onibex/oneconnect-data-modeler-s4hana/blob/main/docs/es/01-overview/README.md)
+- [Instalación](https://github.com/Onibex/oneconnect-data-modeler-s4hana/blob/main/docs/es/02-installation/README.md)
+- [Importación de los paquetes con abapGit](https://github.com/Onibex/oneconnect-data-modeler-s4hana/blob/main/docs/es/02-installation/01-import-with-abapgit.md)
+- [Pasos posteriores a la importación](https://github.com/Onibex/oneconnect-data-modeler-s4hana/blob/main/docs/es/02-installation/02-post-installation.md)
+- [Manuales de uso](https://github.com/Onibex/oneconnect-data-modeler-s4hana/blob/main/docs/es/03-user-manuals/README.md)
+- [Referencia](https://github.com/Onibex/oneconnect-data-modeler-s4hana/blob/main/docs/es/04-reference/README.md)
+- [ZONIBEX_ONECONNECT — Núcleo del OneConnect Data Modeler](https://github.com/Onibex/oneconnect-data-modeler-s4hana/blob/main/docs/es/04-reference/01-zonibex-oneconnect.md)
+- [ZONIBEX_ONECONNECT_RAP_EVENT — Eventos de negocio RAP en tiempo real](https://github.com/Onibex/oneconnect-data-modeler-s4hana/blob/main/docs/es/04-reference/02-zonibex-oneconnect-rap-event.md)
+- [ZONIBEX_ONECONNECT_BOR_EVENT — Eventos BOR propios](https://github.com/Onibex/oneconnect-data-modeler-s4hana/blob/main/docs/es/04-reference/03-zonibex-oneconnect-bor-event.md)
+- [ZONIBEX_BTE — Eventos de FI en tiempo real mediante BTE](https://github.com/Onibex/oneconnect-data-modeler-s4hana/blob/main/docs/es/04-reference/04-zonibex-bte.md)
+- [ZONIBEX_BW — Customizing de extractores BW y de Data Lake](https://github.com/Onibex/oneconnect-data-modeler-s4hana/blob/main/docs/es/04-reference/05-zonibex-bw.md)
+- [Lista de objetos](https://github.com/Onibex/oneconnect-data-modeler-s4hana/blob/main/docs/es/04-reference/06-object-list/README.md)
+
+## Source code
+
+- [abap/](https://github.com/Onibex/oneconnect-data-modeler-s4hana/tree/main/abap): one folder per ABAP package in the native abapGit format (`.abapgit.xml` plus `src/`): ZONIBEX_ONECONNECT, ZONIBEX_BW, ZONIBEX_ONECONNECT_BOR_EVENT, ZONIBEX_BTE, ZONIBEX_ONECONNECT_RAP_EVENT.
+
+## Repository
+
+- [CONTRIBUTING.md](https://github.com/Onibex/oneconnect-data-modeler-s4hana/blob/main/CONTRIBUTING.md), [SUPPORT.md](https://github.com/Onibex/oneconnect-data-modeler-s4hana/blob/main/SUPPORT.md), [SECURITY.md](https://github.com/Onibex/oneconnect-data-modeler-s4hana/blob/main/SECURITY.md), [CHANGELOG.md](https://github.com/Onibex/oneconnect-data-modeler-s4hana/blob/main/CHANGELOG.md)
+
+## Related
+
+- [OneConnect documentation](https://github.com/Onibex/oneconnect-docs): the documentation hub of OneConnect, with the user manuals of the Data Modeler, the Smart Gateway and the connectors.
+- [Onibex Help Center](https://help.onibex.com/portal/en/kb): articles on configuring and using OneConnect.
+- [ASK. Agentic Semantic Knowledge](https://github.com/Onibex/agentic-semantic-knowledge-ask): AI-powered semantic querying over SAP Data Products.
+- [eCommerce 360°](https://github.com/Onibex/ecommerce-docs): the B2B/B2C commerce platform designed for use with SAP ERP.
+- [Onibex on GitHub](https://github.com/Onibex): the public repositories of Onibex.
+
+## Licensing
+
+- [LICENSE](https://github.com/Onibex/oneconnect-data-modeler-s4hana/blob/main/LICENSE): PolyForm Strict License 1.0.0 or PolyForm Free Trial License 1.0.0, at your option.
+- [COMMERCIAL-LICENSE.md](https://github.com/Onibex/oneconnect-data-modeler-s4hana/blob/main/COMMERCIAL-LICENSE.md): production and other commercial use.
+- [THIRD-PARTY-NOTICES.md](https://github.com/Onibex/oneconnect-data-modeler-s4hana/blob/main/THIRD-PARTY-NOTICES.md): third-party components and their licenses.
+
+Copyright (c) 2026 Onibex, LLC. All rights reserved.
+
+## Contact
+
+- Onibex: contact@onibex.com · Support: support@onibex.com

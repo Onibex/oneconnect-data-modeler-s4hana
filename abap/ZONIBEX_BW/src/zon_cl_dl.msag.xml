@@ -1,0 +1,201 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_MSAG" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <T100A>
+    <ARBGB>ZON_CL_DL</ARBGB>
+    <MASTERLANG>E</MASTERLANG>
+   </T100A>
+   <T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZON_CL_DL</ARBGB>
+     <MSGNR>000</MSGNR>
+     <TEXT>&amp;1 &amp;2 &amp;3</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZON_CL_DL</ARBGB>
+     <MSGNR>001</MSGNR>
+     <TEXT>No data sent for &amp;1  - doc &amp;2</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZON_CL_DL</ARBGB>
+     <MSGNR>002</MSGNR>
+     <TEXT>Successfully sent &amp;1 - doc &amp;2</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZON_CL_DL</ARBGB>
+     <MSGNR>003</MSGNR>
+     <TEXT>&amp;1</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZON_CL_DL</ARBGB>
+     <MSGNR>004</MSGNR>
+     <TEXT>There is no defined EndPoint in TVARVC table</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZON_CL_DL</ARBGB>
+     <MSGNR>005</MSGNR>
+     <TEXT>Error while sending JSON to Kafka</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZON_CL_DL</ARBGB>
+     <MSGNR>006</MSGNR>
+     <TEXT>There are no entries with the selected parameters</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZON_CL_DL</ARBGB>
+     <MSGNR>007</MSGNR>
+     <TEXT>Extractor successfully sent</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZON_CL_DL</ARBGB>
+     <MSGNR>008</MSGNR>
+     <TEXT>Sent requests: &amp;, Total Size &amp;</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZON_CL_DL</ARBGB>
+     <MSGNR>009</MSGNR>
+     <TEXT>Error in SELECT statement</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZON_CL_DL</ARBGB>
+     <MSGNR>010</MSGNR>
+     <TEXT>The job has been successfully created - validate in SM37</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZON_CL_DL</ARBGB>
+     <MSGNR>011</MSGNR>
+     <TEXT>Provide Accounting Date</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZON_CL_DL</ARBGB>
+     <MSGNR>012</MSGNR>
+     <TEXT>Provide Fiscal Period</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZON_CL_DL</ARBGB>
+     <MSGNR>013</MSGNR>
+     <TEXT>Customize the extractor on ZONTA_DL_EXTFILT table</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZON_CL_DL</ARBGB>
+     <MSGNR>014</MSGNR>
+     <TEXT>Error while creating the job, try again</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZON_CL_DL</ARBGB>
+     <MSGNR>015</MSGNR>
+     <TEXT>Records updated/inserted in ZONTA_DL_COLUMNS table</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZON_CL_DL</ARBGB>
+     <MSGNR>016</MSGNR>
+     <TEXT>Error while updating records in ZONTA_DL_COLUMNS table</TEXT>
+    </T100>
+   </T100>
+   <I18N_LANGS>
+    <LANGU>S</LANGU>
+   </I18N_LANGS>
+   <T100T>
+    <T100T>
+     <SPRSL>S</SPRSL>
+     <ARBGB>ZON_CL_DL</ARBGB>
+    </T100T>
+   </T100T>
+   <T100_TEXTS>
+    <item>
+     <SPRSL>S</SPRSL>
+     <MSGNR>000</MSGNR>
+     <TEXT>&amp;1 &amp;2 &amp;3</TEXT>
+    </item>
+    <item>
+     <SPRSL>S</SPRSL>
+     <MSGNR>001</MSGNR>
+     <TEXT>No se han enviado datos para &amp;1 - doc &amp;2</TEXT>
+    </item>
+    <item>
+     <SPRSL>S</SPRSL>
+     <MSGNR>002</MSGNR>
+     <TEXT>Enviado exitosamente &amp;1 - doc &amp;2</TEXT>
+    </item>
+    <item>
+     <SPRSL>S</SPRSL>
+     <MSGNR>003</MSGNR>
+     <TEXT>&amp;1</TEXT>
+    </item>
+    <item>
+     <SPRSL>S</SPRSL>
+     <MSGNR>004</MSGNR>
+     <TEXT>Sin Ruta en TVARVC para server kafka</TEXT>
+    </item>
+    <item>
+     <SPRSL>S</SPRSL>
+     <MSGNR>005</MSGNR>
+     <TEXT>Error al enviar el JSON a kafka</TEXT>
+    </item>
+    <item>
+     <SPRSL>S</SPRSL>
+     <MSGNR>006</MSGNR>
+     <TEXT>No hay entradas con los parámetros seleccionados</TEXT>
+    </item>
+    <item>
+     <SPRSL>S</SPRSL>
+     <MSGNR>007</MSGNR>
+     <TEXT>Extractor enviado exitosamente</TEXT>
+    </item>
+    <item>
+     <SPRSL>S</SPRSL>
+     <MSGNR>008</MSGNR>
+     <TEXT>Se han enviado &amp; requests, total size &amp;</TEXT>
+    </item>
+    <item>
+     <SPRSL>S</SPRSL>
+     <MSGNR>009</MSGNR>
+     <TEXT>Error en la sentencia SELECT</TEXT>
+    </item>
+    <item>
+     <SPRSL>S</SPRSL>
+     <MSGNR>010</MSGNR>
+     <TEXT>El job ha sido creado exitosamente - valide en SM37</TEXT>
+    </item>
+    <item>
+     <SPRSL>S</SPRSL>
+     <MSGNR>011</MSGNR>
+     <TEXT>Introduzca Fecha de Contabilización</TEXT>
+    </item>
+    <item>
+     <SPRSL>S</SPRSL>
+     <MSGNR>012</MSGNR>
+     <TEXT>Introduzca Periodo Fiscal</TEXT>
+    </item>
+    <item>
+     <SPRSL>S</SPRSL>
+     <MSGNR>013</MSGNR>
+     <TEXT>Configure extractor en tabla ZONTA_DL_EXTFILT</TEXT>
+    </item>
+    <item>
+     <SPRSL>S</SPRSL>
+     <MSGNR>014</MSGNR>
+     <TEXT>Error al crear job, intente nuevamente</TEXT>
+    </item>
+   </T100_TEXTS>
+  </asx:values>
+ </asx:abap>
+</abapGit>

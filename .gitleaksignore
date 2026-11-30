@@ -1,0 +1,31 @@
+# Allowlist for the `Secret scanning` job in .github/workflows/license.yml.
+#
+# THE RULE: one entry per finding, each with a comment above it that says what
+# it is, why it is allowed and the date it was recorded. Never a wildcard, never
+# a whole path, never a rule id on its own. A blanket ignore makes the job green
+# while checking nothing.
+#
+# Format: one gitleaks fingerprint per line, in its three-part form,
+#
+#     <file path>:<rule id>:<line number>
+#
+# The three-part form does not name a commit, so it holds in every commit where
+# that line carries that finding, and it survives a rewritten history. Take the
+# file path, rule id and line number from the job output (values are printed
+# redacted, so it is safe to copy them from the CI log) and leave out the commit
+# sha that the output puts in front. When an edit moves the line, the finding
+# shows up again under its new line number: check it again and update the entry.
+#
+# WHEN A REAL FINDING APPEARS, the order is not negotiable:
+#
+#   1. ROTATE the credential. That is the only real remediation.
+#   2. THEN record the finding here, with the commit and the date it was rotated.
+#
+# Never the other way round: an entry added before rotation hides a live
+# credential and reads, to the next person, exactly like one that is safe.
+#
+# For a false positive (an identifier or an example that only looks like a
+# secret), say so in the comment above the entry and do not quote the value:
+# quoting it would make the comment a finding of its own.
+
+# ── Entries ──────────────────────────────────────────────────────────────────

@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_DTEL" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <DD04V>
+    <ROLLNAME>ZONDE_SWO_PARENT</ROLLNAME>
+    <DDLANGUAGE>E</DDLANGUAGE>
+    <DOMNAME>ZOND_OJ_NAME</DOMNAME>
+    <HEADLEN>10</HEADLEN>
+    <SCRLEN3>20</SCRLEN3>
+    <DDTEXT>Supertype</DDTEXT>
+    <REPTEXT>Supertype</REPTEXT>
+    <SCRTEXT_L>Supertype</SCRTEXT_L>
+    <DTELMASTER>D</DTELMASTER>
+    <REFKIND>D</REFKIND>
+   </DD04V>
+   <I18N_LANGS>
+    <LANGU>S</LANGU>
+   </I18N_LANGS>
+   <DD04_TEXTS>
+    <item>
+     <DDLANGUAGE>S</DDLANGUAGE>
+     <DDTEXT>Tp.objeto</DDTEXT>
+     <REPTEXT>Tp.objeto</REPTEXT>
+     <SCRTEXT_L>Tp.objeto</SCRTEXT_L>
+    </item>
+   </DD04_TEXTS>
+  </asx:values>
+ </asx:abap>
+</abapGit>
